@@ -1,0 +1,4 @@
+# VieNeu-TTS HTTP Server - On-device Vietnamese TTS
+fastapi>=0.100.0
+uvicorn>=0.22.0
+vieneu>=1.2.0

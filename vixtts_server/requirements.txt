@@ -1,0 +1,11 @@
+# ViXTTS HTTP Server - Coqui XTTS Vietnamese fork
+fastapi>=0.100.0
+uvicorn>=0.22.0
+torch>=2.0.0
+torchaudio>=2.0.0
+huggingface_hub>=0.20.0
+underthesea>=9.0.0
+unidecode>=1.3.0
+soundfile>=0.12.0
+# Coqui TTS (XTTS). If BeamSearchScorer error: pip install "transformers>=4.40,<4.46" first
+TTS>=0.22.0

@@ -1,0 +1,28 @@
+# Khong upload
+voice_service.py
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Output
+output/
+*.wav
+*.mp3
+
+# Model (tai bang download_model.py)
+vixtts_server/model/
+vieneu_server/model/
+vits_server/model/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# Dùng chung: test scripts, voice_service
+httpx>=0.24.0
+python-dotenv>=1.0.0
+fastapi>=0.100.0
+uvicorn>=0.22.0
